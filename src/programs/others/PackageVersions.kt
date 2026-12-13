@@ -31,13 +31,13 @@ fun main() {
         "latest selenium",
         "latest meteor"
     )
-    val out = solve2(queries)
+    val out = solveVersion(queries)
     println(out.joinToString()) // true, true, v2, true, v2.1, NotInstalled
 }
 
 
 
-fun solve2(queries: Array<String>): MutableList<String> {
+fun solveVersion(queries: Array<String>): MutableList<String> {
     val installed = mutableListOf<String>()
     var currMajor = -1
     var currMinor = -1
